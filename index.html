@@ -1029,6 +1029,57 @@
       object-fit: cover;
     }
 
+    .promo-band {
+      padding-block: 72px;
+    }
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .promo-card {
+      display: block;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+    }
+
+    .promo-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .promo-card__frame {
+      aspect-ratio: 9 / 16;
+      background-color: var(--royal-blue);
+    }
+
+    .promo-card__frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .promo-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .promo-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin-inline: auto;
+      }
+    }
+
     .cat-card__title {
       font-size: 1.1rem;
       font-weight: 700;
@@ -2253,6 +2304,55 @@
               <a href="#how-it-works" class="link-underline">Explore category →</a>
             </article>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         IN-STORE PROMOTIONS (Featured Department Flyers)
+         ====================================================================== -->
+    <section class="section promo-band" id="promotions">
+      <div class="wrap">
+        <div class="explore-head">
+          <div>
+            <span class="eyebrow">In Store Now</span>
+            <h2 class="explore-head__title">Featured Departments</h2>
+          </div>
+          <div class="explore-head__right">
+            <p>A closer look at what's on our shelves right now — message us on WhatsApp for prices and availability.</p>
+          </div>
+        </div>
+
+        <div class="promo-grid">
+          <a href="#contact" class="promo-card" aria-label="Ask about Cosmetics on WhatsApp">
+            <div class="promo-card__frame">
+              <img
+                src="image/realimage/WhatsApp%20Image%202026-12-17%20at%2021.02.55.jpeg"
+                alt="Royal Market Place Cosmetics department — perfumes, deodorants, body oil, hair products, facial creams, roll-on"
+                loading="lazy"
+              />
+            </div>
+          </a>
+
+          <a href="#contact" class="promo-card" aria-label="Ask about the Boutique on WhatsApp">
+            <div class="promo-card__frame">
+              <img
+                src="image/realimage/WhatsApp%20Image%202026-12-17%20at%2021.03.05.jpeg"
+                alt="Royal Market Place Boutique — unisex wears, shoes, bags, jewelries"
+                loading="lazy"
+              />
+            </div>
+          </a>
+
+          <a href="#contact" class="promo-card" aria-label="Ask about Frozen Food on WhatsApp">
+            <div class="promo-card__frame">
+              <img
+                src="image/realimage/WhatsApp%20Image%202026-12-17%20at%2021.03.06.jpeg"
+                alt="Royal Market Place Frozen Food — chicken, beef, fish, eggs, and more"
+                loading="lazy"
+              />
+            </div>
+          </a>
         </div>
       </div>
     </section>
